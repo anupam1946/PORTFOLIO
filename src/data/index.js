@@ -54,10 +54,10 @@ When I'm not in front of a screen, you'll find me hiking the trails around Valle
     },
     {
       role: "Web Development",
-      company: "Milo Logic Pvt. Ltd.",
-      location: "Kathmandu, Nepal",
-      period: "February 2024 – Present",
-      desc: "Developed responsive web pages using HTML, CSS, and JavaScript. Assisted in building a CMS dashboard that reduced content update time by 60% for clients.",
+      company: "velocity digital Pvt. Ltd.",
+      location: "Bhairahawa, Nepal",
+      period: "March 15 2024 – December 2026",
+      desc: "Developed responsive web pages using HTML, CSS, and JavaScript, Python. Assisted in building a CMS dashboard that reduced content update time by 60% for clients.",
     },
     {
       role: "Freelance Developer",
@@ -653,32 +653,17 @@ export const achievements = [
   {
     id: 2,
     title: "Full Stack Developer",
-    issuer: "Milo Logic Pvt. Ltd.",
+    issuer: "velocity digital Pvt. Ltd.",
     date: "February 2024 - Present",
     expiryDate: null,
-    credentialId: "MILO-FSD-2024",
+    credentialId: "VD/2026-044",
     credentialUrl: "#",
     description: "Full stack development role involving responsive web page development, CMS dashboard creation, and client project delivery.",
-    details: "Working as a Full Stack Developer at Milo Logic Pvt. Ltd. in Kathmandu. Developed responsive web pages using HTML, CSS, and JavaScript. Assisted in building a CMS dashboard that reduced content update time by 60% for clients. Worked on multiple client projects, implementing both frontend and backend solutions, and maintained code quality and best practices across all deliverables.",
-    tags: ["Full Stack", "React", "Node.js", "CMS Development"],
+    details: "Working as a Full Stack Developer at Velocity Digital Pvt. Ltd. in Bhairahawa. Developed responsive web pages using HTML, CSS, and JavaScript and Python. Assisted in building a CMS dashboard that reduced content update time by 60% for clients as well as developed ERP systems with the team. Worked on multiple client projects, implementing both frontend and backend solutions, and maintained code quality and best practices across all deliverables.",
+    tags: ["Full Stack", "React", "Node.js","Python", "CMS Development"],
     featured: true,
     color: "#0ea5e9",
-    image: "/certificates/milo-logic.jpg"
-  },
-  {
-    id: 3,
-    title: "System Administrator",
-    issuer: "Steller Tech Labs",
-    date: "2023 - 2024",
-    expiryDate: null,
-    credentialId: "STELLER-SYS-ADM-2023",
-    credentialUrl: "#",
-    description: "System administration and infrastructure management with focus on server maintenance, user support, and network operations.",
-    details: "Served as a System Administrator at Steller Tech Labs, responsible for managing server infrastructure, user account management, and network operations. Maintained system security, performed regular backups, monitored system performance, and provided technical support to end users. Gained valuable experience in infrastructure management and IT operations.",
-    tags: ["System Administration", "Infrastructure", "Server Management", "IT Operations"],
-    featured: false,
-    color: "#a855f7",
-    image: "/certificates/exp.jpg"
+    image: "/certificates/velocity-digital.jpeg"
   },
   {
     id: 4,

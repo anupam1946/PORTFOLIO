@@ -724,6 +724,6 @@ export const achievements = [
     skills: ["Privacy And Data Confidentiality", "Network Vulnerabilities", "cyber Security Best Practices", "Threat detection and Mitigation"],
     featured: false,
     color: "#06b6d4",
-    image: "/certificates/introduction-cybersecurity.pdf"
+    image: "/certificates/introduction-cybersecurity.jpeg"
   },
 ];

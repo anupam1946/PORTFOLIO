@@ -710,4 +710,20 @@ export const achievements = [
     color: "#06b6d4",
     image: "/certificates/react-typescript.jpg"
   },
+    {
+    id: 6,
+    title: "Introduction to Cybersecurity",
+    issuer: "Cisco Networking Academy",
+    date: "April 2024",
+    expiryDate: null,
+    CertlId: "cbe0dd9c-4ff0-47b0-b8b9-6a6c77c1bfce",
+    credentialUrl: "#",
+    description: "Introduction to cybersecurity principles and practices.",
+    details: "Completed an introductory course on cybersecurity, covering fundamental concepts, threat modeling, and security best practices. Gained insights into protecting digital assets and maintaining secure systems in a rapidly evolving threat landscape.",
+    tags: ["Cybersecurity", "Network Security", "Risk Management"],
+    skills: ["Privacy And Data Confidentiality", "Network Vulnerabilities", "cyber Security Best Practices", "Threat detection and Mitigation"],
+    featured: false,
+    color: "#06b6d4",
+    image: "/certificates/introduction-cybersecurity.pdf"
+  },
 ];

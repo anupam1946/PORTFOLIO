@@ -236,7 +236,7 @@ export function AchievementDetail() {
                 className="w-full h-auto object-cover"
               />
               <p className={`text-xs text-center py-3 ${isDark ? 'bg-zinc-900 text-zinc-500' : 'bg-zinc-50 text-zinc-400'}`}>
-                Certificate/Badge Image - Replace with your actual certificate
+                Certificate/Badge Image - actual certificate
               </p>
             </div>
           )}

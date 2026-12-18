@@ -711,7 +711,7 @@ export const achievements = [
     image: "/certificates/react-typescript.jpg"
   },
     {
-    id: 6,
+    id: 7,
     title: "Introduction to Cybersecurity",
     issuer: "Cisco Networking Academy",
     date: "April 2024",

@@ -654,7 +654,7 @@ export const achievements = [
     id: 2,
     title: "Full Stack Developer",
     issuer: "velocity digital Pvt. Ltd.",
-    date: "February 2024 - Present",
+    date: "March 2024 - December 2026",
     expiryDate: null,
     credentialId: "VD/2026-044",
     credentialUrl: "#",
